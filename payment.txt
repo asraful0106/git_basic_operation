@@ -1,1 +1,6 @@
 Payment gateway integration
+Step 1: Create payment form
+Step 2; Add validation
+Step 3: Connect to Stripe
+Step 4: Handle errors
+Step 5: Write tests
